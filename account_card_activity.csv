@@ -1,0 +1,101 @@
+CustomerID,AccountType,OpenDate,CardType,Status,CreditLimit
+CUST000001,Checking,2024-08-24,Gold,Active,10000
+CUST000002,Checking,2023-05-29,Premium,Active,5000
+CUST000003,Premium Checking,2024-02-12,Standard,Active,2000
+CUST000004,Premium Checking,2025-04-27,Gold,Active,35000
+CUST000005,Checking,2023-02-03,Platinum,Inactive,35000
+CUST000006,Savings,2023-03-01,Gold,Active,25000
+CUST000007,Checking,2021-11-18,Gold,Active,50000
+CUST000008,Checking,2021-11-09,Platinum,Active,50000
+CUST000009,Checking,2022-12-12,Premium,Pending,15000
+CUST000010,Savings,2022-07-13,Standard,Active,25000
+CUST000011,Savings,2022-03-21,Premium,Active,15000
+CUST000012,Savings,2022-07-26,Gold,Pending,50000
+CUST000013,Savings,2024-04-28,Standard,Inactive,25000
+CUST000014,Checking,2022-05-14,Gold,Active,25000
+CUST000015,Checking,2024-12-12,Premium,Active,25000
+CUST000016,Checking,2024-09-25,Gold,Active,50000
+CUST000017,Checking,2021-11-21,Standard,Active,15000
+CUST000018,Checking,2024-11-11,Gold,Inactive,15000
+CUST000019,Premium Checking,2020-05-30,Standard,Active,25000
+CUST000020,Checking,2023-01-05,Standard,Active,5000
+CUST000021,Checking,2021-10-09,Standard,Active,10000
+CUST000022,Checking,2025-03-05,Standard,Active,50000
+CUST000023,Savings,2021-12-13,Standard,Active,10000
+CUST000024,Savings,2023-01-31,Standard,Active,10000
+CUST000025,Checking,2023-03-04,Gold,Active,15000
+CUST000026,Checking,2023-06-18,Standard,Active,15000
+CUST000027,Savings,2021-04-13,Standard,Active,5000
+CUST000028,Checking,2020-11-15,Platinum,Active,10000
+CUST000029,Savings,2025-01-22,Gold,Active,10000
+CUST000030,Savings,2022-04-10,Platinum,Active,25000
+CUST000031,Checking,2023-12-13,Standard,Active,15000
+CUST000032,Checking,2024-04-17,Standard,Active,10000
+CUST000033,Premium Checking,2024-03-28,Standard,Active,35000
+CUST000034,Checking,2023-02-04,Standard,Active,5000
+CUST000035,Checking,2023-12-06,Standard,Active,35000
+CUST000036,Savings,2024-01-17,Standard,Active,35000
+CUST000037,Premium Checking,2023-05-29,Standard,Active,50000
+CUST000038,Premium Checking,2020-10-11,Standard,Active,50000
+CUST000039,Savings,2023-03-28,Gold,Pending,5000
+CUST000040,Checking,2021-05-07,Standard,Active,35000
+CUST000041,Checking,2022-06-25,Gold,Active,10000
+CUST000042,Savings,2022-08-14,Gold,Active,15000
+CUST000043,Checking,2020-12-30,Platinum,Active,5000
+CUST000044,Checking,2023-06-30,Standard,Active,25000
+CUST000045,Premium Checking,2023-05-24,Platinum,Active,35000
+CUST000046,Checking,2021-04-16,Gold,Active,5000
+CUST000047,Checking,2025-02-13,Standard,Active,2000
+CUST000048,Checking,2022-02-23,Platinum,Active,2000
+CUST000049,Checking,2022-04-24,Premium,Inactive,50000
+CUST000050,Checking,2022-05-01,Standard,Active,15000
+CUST000051,Checking,2024-02-05,Standard,Pending,10000
+CUST000052,Checking,2025-05-06,Platinum,Active,15000
+CUST000053,Savings,2025-03-17,Platinum,Active,15000
+CUST000054,Savings,2023-06-22,Standard,Inactive,15000
+CUST000055,Checking,2023-05-21,Standard,Active,15000
+CUST000056,Premium Checking,2020-06-06,Gold,Active,25000
+CUST000057,Checking,2021-04-28,Gold,Active,25000
+CUST000058,Checking,2024-02-13,Gold,Active,50000
+CUST000059,Premium Checking,2022-12-08,Gold,Active,5000
+CUST000060,Checking,2024-01-05,Gold,Active,2000
+CUST000061,Premium Checking,2025-04-03,Platinum,Active,15000
+CUST000062,Checking,2021-08-04,Standard,Active,50000
+CUST000063,Premium Checking,2025-02-01,Standard,Active,5000
+CUST000064,Checking,2022-05-07,Platinum,Active,2000
+CUST000065,Premium Checking,2021-01-13,Platinum,Active,35000
+CUST000066,Checking,2024-12-04,Gold,Active,10000
+CUST000067,Premium Checking,2024-08-30,Gold,Active,25000
+CUST000068,Checking,2023-07-03,Standard,Active,35000
+CUST000069,Checking,2024-02-24,Gold,Inactive,2000
+CUST000070,Premium Checking,2025-01-09,Gold,Active,35000
+CUST000071,Checking,2023-03-28,Standard,Active,10000
+CUST000072,Savings,2021-09-15,Standard,Active,50000
+CUST000073,Savings,2024-08-12,Gold,Active,2000
+CUST000074,Checking,2022-05-25,Standard,Active,35000
+CUST000075,Savings,2024-09-13,Standard,Active,25000
+CUST000076,Checking,2024-04-13,Standard,Active,25000
+CUST000077,Premium Checking,2022-08-21,Standard,Active,5000
+CUST000078,Checking,2020-07-14,Standard,Active,35000
+CUST000079,Checking,2023-04-05,Platinum,Inactive,15000
+CUST000080,Premium Checking,2024-04-01,Gold,Active,35000
+CUST000081,Premium Checking,2023-08-22,Platinum,Active,50000
+CUST000082,Checking,2023-04-01,Platinum,Inactive,2000
+CUST000083,Savings,2021-09-18,Gold,Active,2000
+CUST000084,Checking,2022-10-31,Standard,Active,50000
+CUST000085,Checking,2021-12-23,Gold,Inactive,35000
+CUST000086,Checking,2021-12-01,Gold,Active,50000
+CUST000087,Checking,2023-01-05,Platinum,Active,10000
+CUST000088,Checking,2023-10-07,Gold,Active,50000
+CUST000089,Checking,2025-02-21,Standard,Active,25000
+CUST000090,Premium Checking,2024-02-27,Standard,Active,50000
+CUST000091,Premium Checking,2025-01-24,Gold,Active,2000
+CUST000092,Savings,2021-05-22,Gold,Inactive,25000
+CUST000093,Checking,2020-08-13,Gold,Active,2000
+CUST000094,Checking,2023-04-04,Gold,Active,5000
+CUST000095,Savings,2023-04-30,Premium,Active,15000
+CUST000096,Savings,2023-02-21,Gold,Active,2000
+CUST000097,Checking,2021-09-15,Standard,Active,25000
+CUST000098,Premium Checking,2025-01-29,Standard,Active,5000
+CUST000099,Savings,2023-03-01,Standard,Active,2000
+CUST000100,Premium Checking,2021-08-17,Standard,Active,10000

@@ -1,0 +1,396 @@
+CustomerID,TransactionDate,Amount,MerchantCategory,Channel,Frequency
+CUST000001,2025-03-03,1348.12,Travel,Mobile App,One-time
+CUST000001,2024-11-20,1136.02,Travel,Online,Recurring
+CUST000001,2025-05-04,449.2,Healthcare,Online,One-time
+CUST000001,2025-05-25,912.36,Healthcare,Online,One-time
+CUST000001,2025-09-14,453.31,Gas,In-Store,One-time
+CUST000002,2025-08-31,2492.22,Grocery,Online,One-time
+CUST000002,2025-04-01,1072.7,Utilities,Mobile App,One-time
+CUST000002,2025-01-21,1566.19,Shopping,In-Store,One-time
+CUST000002,2025-10-15,742.17,Travel,In-Store,One-time
+CUST000003,2025-07-11,1247.56,Travel,Online,One-time
+CUST000003,2025-09-08,2365.83,Utilities,Online,Recurring
+CUST000003,2025-05-24,1027.75,Healthcare,Mobile App,Recurring
+CUST000004,2024-11-18,1025.88,Grocery,Online,One-time
+CUST000004,2025-02-20,59.08,Entertainment,Online,One-time
+CUST000004,2025-09-12,1635.34,Healthcare,In-Store,Recurring
+CUST000004,2025-08-06,1808.44,Utilities,Mobile App,Recurring
+CUST000004,2025-05-21,361.29,Entertainment,Online,Recurring
+CUST000005,2024-12-07,222.92,Healthcare,Mobile App,One-time
+CUST000005,2025-09-27,1610.88,Dining,Mobile App,Recurring
+CUST000005,2025-10-22,655.96,Dining,Online,One-time
+CUST000005,2025-10-13,1564.13,Entertainment,In-Store,One-time
+CUST000005,2025-09-10,743.22,Gas,Mobile App,Recurring
+CUST000006,2025-04-14,1418.78,Travel,Mobile App,Recurring
+CUST000006,2025-04-07,1217.1,Grocery,Online,One-time
+CUST000006,2025-03-10,1012.35,Grocery,Online,Recurring
+CUST000007,2025-10-04,437.48,Healthcare,In-Store,Recurring
+CUST000007,2025-06-27,303.2,Gas,In-Store,One-time
+CUST000007,2025-05-21,1632.04,Dining,In-Store,One-time
+CUST000007,2024-11-25,350.85,Grocery,Online,One-time
+CUST000008,2025-02-07,1586.41,Shopping,Online,Recurring
+CUST000008,2025-04-26,1302.11,Utilities,Online,Recurring
+CUST000008,2025-04-23,216.17,Gas,In-Store,One-time
+CUST000008,2025-02-08,728.85,Utilities,Mobile App,One-time
+CUST000009,2024-12-27,1195.37,Healthcare,Mobile App,One-time
+CUST000009,2024-12-25,545.2,Gas,In-Store,One-time
+CUST000009,2025-03-03,138.05,Entertainment,Mobile App,One-time
+CUST000009,2025-04-15,1929.57,Shopping,Online,One-time
+CUST000009,2025-06-26,1243.77,Travel,In-Store,One-time
+CUST000010,2025-06-24,203.64,Gas,In-Store,One-time
+CUST000010,2024-11-13,266.7,Shopping,Online,Recurring
+CUST000010,2025-10-16,2376.09,Healthcare,In-Store,One-time
+CUST000010,2025-08-14,2183.64,Utilities,In-Store,Recurring
+CUST000010,2025-04-18,2451.64,Dining,In-Store,One-time
+CUST000011,2025-10-07,108.17,Dining,In-Store,Recurring
+CUST000011,2025-01-24,1424.18,Dining,Online,One-time
+CUST000011,2025-10-26,750.4,Utilities,Online,One-time
+CUST000011,2025-08-12,1865.21,Gas,Mobile App,One-time
+CUST000012,2025-07-22,102.15,Healthcare,Online,One-time
+CUST000012,2025-01-05,201.61,Shopping,In-Store,One-time
+CUST000012,2024-11-03,1435.35,Utilities,In-Store,Recurring
+CUST000012,2025-04-06,1305.22,Shopping,In-Store,One-time
+CUST000013,2025-03-20,2176.55,Entertainment,Online,One-time
+CUST000013,2025-02-01,2348.28,Travel,Online,One-time
+CUST000013,2025-10-04,1920.3,Shopping,Online,One-time
+CUST000013,2025-02-03,2185.46,Healthcare,Online,One-time
+CUST000013,2024-11-08,1311.07,Grocery,Online,One-time
+CUST000014,2025-05-28,2133.53,Dining,Online,One-time
+CUST000014,2025-04-23,2276.74,Healthcare,Online,One-time
+CUST000014,2024-11-23,319.85,Travel,Mobile App,Recurring
+CUST000014,2025-04-18,2456.0,Healthcare,Mobile App,One-time
+CUST000015,2025-03-21,425.91,Gas,Online,One-time
+CUST000015,2024-11-18,1627.62,Shopping,Mobile App,One-time
+CUST000015,2025-07-18,449.55,Dining,Online,Recurring
+CUST000016,2025-10-28,154.03,Healthcare,Online,One-time
+CUST000016,2025-10-13,2487.32,Shopping,Online,One-time
+CUST000016,2024-11-29,1743.09,Utilities,Mobile App,One-time
+CUST000016,2025-02-06,567.31,Healthcare,Online,Recurring
+CUST000017,2025-07-27,1149.01,Utilities,Online,One-time
+CUST000017,2025-06-18,120.5,Dining,Mobile App,Recurring
+CUST000017,2025-09-23,2329.66,Travel,Online,One-time
+CUST000018,2025-09-25,656.79,Shopping,Online,One-time
+CUST000018,2025-09-26,558.26,Shopping,Mobile App,Recurring
+CUST000018,2025-07-11,1242.91,Utilities,In-Store,Recurring
+CUST000018,2024-12-14,876.04,Dining,In-Store,Recurring
+CUST000018,2025-01-17,2197.79,Travel,Mobile App,One-time
+CUST000019,2025-09-04,409.4,Shopping,Mobile App,One-time
+CUST000019,2025-05-16,273.53,Travel,In-Store,One-time
+CUST000019,2025-03-12,2403.68,Grocery,Online,Recurring
+CUST000019,2025-05-26,844.45,Entertainment,Mobile App,One-time
+CUST000019,2025-02-17,2082.01,Shopping,Online,One-time
+CUST000020,2025-09-17,822.82,Grocery,In-Store,One-time
+CUST000020,2025-04-28,32.59,Shopping,In-Store,One-time
+CUST000020,2025-08-20,1086.28,Dining,Online,One-time
+CUST000021,2025-09-26,265.25,Gas,Online,Recurring
+CUST000021,2024-12-13,759.4,Grocery,In-Store,One-time
+CUST000021,2025-04-23,154.22,Utilities,Online,Recurring
+CUST000021,2025-04-24,1693.37,Gas,In-Store,One-time
+CUST000022,2025-10-26,173.41,Grocery,Online,One-time
+CUST000022,2025-09-05,12.56,Dining,Online,Recurring
+CUST000022,2025-07-26,1133.95,Healthcare,In-Store,Recurring
+CUST000023,2025-01-18,215.13,Entertainment,Online,One-time
+CUST000023,2025-04-21,2377.65,Gas,Online,One-time
+CUST000023,2025-01-03,1055.12,Travel,Mobile App,Recurring
+CUST000023,2025-02-18,808.65,Entertainment,Online,One-time
+CUST000023,2024-12-17,2171.63,Utilities,Online,Recurring
+CUST000024,2025-08-22,406.52,Grocery,Mobile App,Recurring
+CUST000024,2025-08-15,1139.7,Dining,In-Store,One-time
+CUST000024,2025-05-05,2280.47,Dining,In-Store,Recurring
+CUST000024,2025-06-02,13.07,Healthcare,Online,One-time
+CUST000024,2025-03-19,1400.45,Utilities,In-Store,One-time
+CUST000025,2025-07-08,1479.76,Utilities,Online,One-time
+CUST000025,2025-08-22,1166.85,Entertainment,Online,One-time
+CUST000025,2025-07-30,1807.5,Travel,In-Store,Recurring
+CUST000025,2025-07-23,2270.47,Travel,In-Store,One-time
+CUST000026,2025-08-18,2466.79,Utilities,Online,One-time
+CUST000026,2025-08-02,1759.14,Dining,In-Store,Recurring
+CUST000026,2024-11-14,1299.1,Grocery,Mobile App,One-time
+CUST000027,2025-07-09,900.93,Healthcare,Online,One-time
+CUST000027,2025-05-12,1736.05,Healthcare,Online,One-time
+CUST000027,2025-01-01,2379.36,Shopping,In-Store,One-time
+CUST000028,2025-08-21,139.41,Utilities,Online,Recurring
+CUST000028,2024-12-09,1788.08,Entertainment,In-Store,One-time
+CUST000028,2025-10-26,1655.44,Utilities,In-Store,Recurring
+CUST000028,2025-10-30,111.48,Gas,In-Store,One-time
+CUST000029,2025-10-21,625.29,Shopping,In-Store,One-time
+CUST000029,2025-06-08,2439.9,Gas,In-Store,Recurring
+CUST000029,2024-12-28,1650.18,Travel,Online,One-time
+CUST000029,2025-04-05,578.85,Utilities,In-Store,One-time
+CUST000030,2025-03-04,1703.77,Shopping,Online,One-time
+CUST000030,2024-12-05,443.74,Shopping,In-Store,One-time
+CUST000030,2025-01-13,871.38,Gas,In-Store,One-time
+CUST000030,2025-09-13,2168.91,Utilities,In-Store,One-time
+CUST000031,2025-03-19,2184.82,Dining,In-Store,One-time
+CUST000031,2025-03-04,1484.95,Entertainment,Online,One-time
+CUST000031,2025-10-15,1582.58,Healthcare,Online,Recurring
+CUST000031,2025-07-25,2273.49,Healthcare,In-Store,One-time
+CUST000032,2025-01-13,2137.42,Shopping,Online,One-time
+CUST000032,2025-07-14,1486.37,Healthcare,Online,One-time
+CUST000032,2024-12-11,1633.79,Grocery,Mobile App,One-time
+CUST000032,2025-03-18,32.49,Grocery,In-Store,One-time
+CUST000033,2025-01-03,594.34,Dining,Online,One-time
+CUST000033,2025-08-01,849.14,Entertainment,Online,One-time
+CUST000033,2025-02-11,1546.69,Grocery,Online,One-time
+CUST000034,2025-07-18,1843.64,Shopping,In-Store,Recurring
+CUST000034,2025-07-05,2016.12,Gas,Mobile App,One-time
+CUST000034,2025-02-24,288.68,Dining,Mobile App,One-time
+CUST000035,2025-10-13,138.73,Grocery,Online,One-time
+CUST000035,2025-03-02,230.5,Grocery,In-Store,One-time
+CUST000035,2025-01-30,2466.71,Utilities,In-Store,One-time
+CUST000036,2024-12-31,2433.01,Healthcare,In-Store,One-time
+CUST000036,2025-05-08,863.21,Entertainment,Online,One-time
+CUST000036,2025-01-05,367.42,Dining,Online,One-time
+CUST000037,2024-11-26,243.81,Utilities,Online,One-time
+CUST000037,2025-08-08,645.71,Grocery,Mobile App,Recurring
+CUST000037,2025-07-11,617.93,Dining,Mobile App,One-time
+CUST000037,2025-08-18,291.64,Grocery,In-Store,One-time
+CUST000038,2025-01-19,1650.62,Shopping,In-Store,One-time
+CUST000038,2025-03-27,406.63,Utilities,Online,Recurring
+CUST000038,2025-05-17,2483.41,Shopping,In-Store,One-time
+CUST000038,2024-12-13,1629.77,Entertainment,Online,One-time
+CUST000038,2025-08-12,2195.95,Healthcare,Online,Recurring
+CUST000039,2024-12-27,1626.2,Shopping,Online,One-time
+CUST000039,2025-04-17,1412.96,Travel,Online,One-time
+CUST000039,2025-01-01,1368.76,Travel,Online,One-time
+CUST000039,2024-11-12,429.43,Entertainment,In-Store,One-time
+CUST000040,2025-08-09,2159.7,Utilities,Mobile App,Recurring
+CUST000040,2025-03-26,859.71,Gas,Online,One-time
+CUST000040,2025-01-06,1196.97,Travel,In-Store,Recurring
+CUST000040,2024-11-03,2389.25,Shopping,Mobile App,One-time
+CUST000040,2024-12-01,1622.21,Gas,Mobile App,One-time
+CUST000041,2025-02-04,500.91,Shopping,Online,One-time
+CUST000041,2025-09-11,1678.54,Shopping,Mobile App,One-time
+CUST000041,2025-06-11,233.17,Entertainment,In-Store,One-time
+CUST000041,2025-06-23,2059.7,Entertainment,Online,One-time
+CUST000041,2025-08-20,2001.45,Healthcare,In-Store,One-time
+CUST000042,2025-01-08,2295.2,Gas,In-Store,Recurring
+CUST000042,2025-05-14,118.1,Dining,Online,One-time
+CUST000042,2025-07-07,1292.79,Gas,Online,One-time
+CUST000042,2025-10-23,445.19,Grocery,Mobile App,Recurring
+CUST000043,2025-06-01,646.56,Gas,Online,Recurring
+CUST000043,2025-09-03,1681.85,Grocery,Online,One-time
+CUST000043,2025-03-05,390.93,Grocery,In-Store,Recurring
+CUST000044,2025-06-06,248.33,Utilities,Online,One-time
+CUST000044,2025-05-26,1598.52,Grocery,Online,One-time
+CUST000044,2025-02-21,363.02,Utilities,Online,One-time
+CUST000044,2024-12-14,1112.37,Shopping,In-Store,One-time
+CUST000044,2025-01-26,329.7,Travel,In-Store,One-time
+CUST000045,2025-07-16,207.75,Utilities,In-Store,One-time
+CUST000045,2025-08-21,815.2,Travel,Online,One-time
+CUST000045,2025-02-06,1302.46,Dining,In-Store,One-time
+CUST000045,2025-05-26,1354.63,Entertainment,In-Store,One-time
+CUST000045,2025-01-06,817.59,Travel,Online,One-time
+CUST000046,2025-07-23,1398.88,Dining,Online,One-time
+CUST000046,2025-06-05,1410.12,Gas,Mobile App,One-time
+CUST000046,2025-01-03,510.32,Utilities,Online,One-time
+CUST000046,2025-09-08,1892.85,Grocery,Online,Recurring
+CUST000047,2025-06-11,962.49,Healthcare,Online,One-time
+CUST000047,2025-10-28,1845.58,Utilities,In-Store,Recurring
+CUST000047,2025-06-06,241.39,Entertainment,Online,Recurring
+CUST000047,2025-05-25,1525.13,Gas,In-Store,One-time
+CUST000047,2025-06-13,302.95,Healthcare,Online,One-time
+CUST000048,2025-02-17,2343.02,Grocery,In-Store,Recurring
+CUST000048,2025-04-26,1123.53,Gas,Mobile App,One-time
+CUST000048,2025-06-12,2480.47,Shopping,Online,One-time
+CUST000049,2025-09-21,1353.93,Shopping,Online,Recurring
+CUST000049,2025-05-28,1806.34,Travel,In-Store,One-time
+CUST000049,2025-08-21,813.09,Travel,Online,One-time
+CUST000050,2025-04-10,2439.27,Utilities,Mobile App,One-time
+CUST000050,2025-02-22,2156.42,Gas,In-Store,One-time
+CUST000050,2024-12-01,1914.38,Shopping,Online,Recurring
+CUST000050,2025-10-08,1669.1,Dining,Online,One-time
+CUST000051,2025-08-15,2408.16,Gas,In-Store,One-time
+CUST000051,2025-08-02,786.42,Entertainment,Mobile App,One-time
+CUST000051,2025-05-26,547.94,Entertainment,In-Store,One-time
+CUST000052,2025-10-28,1954.1,Dining,Online,One-time
+CUST000052,2025-05-08,153.87,Utilities,Online,One-time
+CUST000052,2025-07-26,195.83,Gas,Online,One-time
+CUST000052,2025-08-14,1732.13,Grocery,In-Store,Recurring
+CUST000052,2025-02-02,589.29,Gas,Online,One-time
+CUST000053,2025-03-16,1813.55,Shopping,Mobile App,One-time
+CUST000053,2025-10-26,1318.51,Entertainment,Mobile App,One-time
+CUST000053,2025-08-08,2409.92,Healthcare,Online,One-time
+CUST000053,2025-03-01,1977.94,Shopping,In-Store,One-time
+CUST000054,2025-08-29,815.52,Dining,Online,Recurring
+CUST000054,2024-11-29,170.9,Utilities,In-Store,One-time
+CUST000054,2025-04-28,1618.76,Shopping,Mobile App,One-time
+CUST000054,2025-01-24,326.73,Dining,Online,One-time
+CUST000054,2025-03-15,2028.61,Shopping,Online,One-time
+CUST000055,2025-09-21,2231.29,Grocery,Online,One-time
+CUST000055,2025-06-26,2024.12,Utilities,Online,Recurring
+CUST000055,2024-12-23,640.12,Utilities,In-Store,One-time
+CUST000056,2025-02-11,2238.84,Utilities,Online,Recurring
+CUST000056,2024-11-24,1300.84,Travel,Online,Recurring
+CUST000056,2025-08-07,1703.77,Shopping,Online,One-time
+CUST000056,2025-07-16,2007.31,Travel,Online,Recurring
+CUST000057,2025-03-15,889.6,Entertainment,Mobile App,Recurring
+CUST000057,2025-04-05,1656.81,Gas,Online,One-time
+CUST000057,2025-02-14,1654.15,Utilities,Online,One-time
+CUST000058,2025-03-27,2248.26,Utilities,In-Store,One-time
+CUST000058,2025-09-14,645.98,Gas,In-Store,One-time
+CUST000058,2025-07-06,114.46,Dining,Online,One-time
+CUST000058,2024-11-20,2450.13,Entertainment,In-Store,Recurring
+CUST000058,2025-01-18,1545.08,Dining,Online,One-time
+CUST000059,2025-05-03,246.58,Utilities,Online,One-time
+CUST000059,2025-07-11,2358.26,Entertainment,Mobile App,One-time
+CUST000059,2025-05-12,41.66,Shopping,Online,Recurring
+CUST000059,2025-07-06,2199.38,Gas,Mobile App,One-time
+CUST000060,2025-06-06,2446.21,Entertainment,In-Store,Recurring
+CUST000060,2025-03-11,144.11,Utilities,In-Store,Recurring
+CUST000060,2025-10-11,1353.49,Shopping,Online,One-time
+CUST000061,2025-01-23,2413.17,Healthcare,In-Store,Recurring
+CUST000061,2025-01-28,1360.17,Shopping,In-Store,One-time
+CUST000061,2025-07-07,1416.9,Shopping,Online,One-time
+CUST000061,2025-01-25,1905.19,Healthcare,Online,One-time
+CUST000061,2025-08-22,624.23,Shopping,Mobile App,One-time
+CUST000062,2025-03-23,2200.74,Dining,Online,One-time
+CUST000062,2025-01-04,1543.8,Travel,In-Store,One-time
+CUST000062,2025-08-08,2121.64,Dining,Online,One-time
+CUST000062,2025-10-19,1876.37,Shopping,Online,One-time
+CUST000062,2025-03-04,2106.51,Entertainment,Mobile App,Recurring
+CUST000063,2025-06-23,1807.96,Utilities,Online,One-time
+CUST000063,2025-03-17,1037.43,Utilities,Online,One-time
+CUST000063,2025-02-15,461.49,Shopping,Online,One-time
+CUST000063,2025-10-29,1280.17,Travel,Online,One-time
+CUST000063,2025-09-08,1760.33,Utilities,In-Store,One-time
+CUST000064,2025-05-27,67.1,Travel,In-Store,One-time
+CUST000064,2025-06-03,842.25,Entertainment,Mobile App,One-time
+CUST000064,2024-11-11,1298.0,Utilities,Online,One-time
+CUST000064,2025-07-12,1090.71,Dining,Online,One-time
+CUST000065,2025-01-03,2495.89,Gas,Online,One-time
+CUST000065,2025-04-18,1594.08,Utilities,Online,One-time
+CUST000065,2025-09-16,2101.11,Travel,In-Store,Recurring
+CUST000065,2024-12-12,469.35,Shopping,Mobile App,One-time
+CUST000065,2025-07-18,70.24,Entertainment,In-Store,One-time
+CUST000066,2025-09-12,2352.29,Dining,Mobile App,One-time
+CUST000066,2025-08-25,2106.41,Shopping,In-Store,One-time
+CUST000066,2025-04-24,1212.59,Entertainment,In-Store,One-time
+CUST000066,2025-01-11,1246.19,Grocery,In-Store,One-time
+CUST000066,2025-01-09,405.68,Gas,Online,One-time
+CUST000067,2025-09-27,43.37,Utilities,Online,One-time
+CUST000067,2025-03-27,696.54,Healthcare,Mobile App,One-time
+CUST000067,2024-12-01,934.31,Healthcare,Online,Recurring
+CUST000068,2025-01-05,2134.19,Travel,Online,Recurring
+CUST000068,2025-10-12,1335.73,Grocery,In-Store,One-time
+CUST000068,2025-05-26,1662.84,Gas,Online,Recurring
+CUST000069,2025-06-01,1052.8,Utilities,In-Store,One-time
+CUST000069,2025-10-12,648.76,Travel,In-Store,One-time
+CUST000069,2025-01-01,1165.19,Grocery,Mobile App,Recurring
+CUST000070,2025-05-25,386.6,Gas,Online,One-time
+CUST000070,2025-08-08,1407.44,Grocery,Mobile App,One-time
+CUST000070,2025-10-05,1809.81,Grocery,In-Store,One-time
+CUST000071,2025-04-18,2118.83,Dining,Online,Recurring
+CUST000071,2025-07-13,548.07,Dining,In-Store,One-time
+CUST000071,2025-06-30,1875.72,Gas,Online,One-time
+CUST000071,2025-09-04,1153.51,Utilities,In-Store,One-time
+CUST000072,2025-01-29,420.12,Healthcare,In-Store,Recurring
+CUST000072,2025-06-12,520.15,Shopping,In-Store,One-time
+CUST000072,2025-02-05,604.6,Grocery,In-Store,Recurring
+CUST000072,2025-08-28,172.36,Entertainment,Online,One-time
+CUST000072,2025-09-21,1249.55,Entertainment,Online,One-time
+CUST000073,2025-05-08,242.59,Shopping,Mobile App,One-time
+CUST000073,2025-08-20,244.15,Gas,In-Store,One-time
+CUST000073,2025-08-09,787.75,Grocery,Online,Recurring
+CUST000073,2025-07-21,1305.27,Gas,In-Store,Recurring
+CUST000073,2025-02-12,1537.55,Shopping,Mobile App,One-time
+CUST000074,2025-03-27,513.02,Utilities,Online,One-time
+CUST000074,2025-05-10,388.74,Gas,In-Store,Recurring
+CUST000074,2025-01-31,2207.22,Gas,In-Store,One-time
+CUST000074,2025-06-26,1050.22,Healthcare,Online,One-time
+CUST000075,2025-02-15,2492.72,Dining,Online,One-time
+CUST000075,2025-01-23,1720.28,Travel,In-Store,One-time
+CUST000075,2025-06-01,207.72,Shopping,Mobile App,One-time
+CUST000075,2025-02-10,2049.47,Dining,Online,Recurring
+CUST000076,2024-11-03,1153.57,Shopping,Online,Recurring
+CUST000076,2025-08-18,844.67,Dining,Online,One-time
+CUST000076,2025-03-29,260.59,Shopping,Online,Recurring
+CUST000077,2024-11-29,1874.58,Grocery,Online,One-time
+CUST000077,2025-02-02,2105.2,Travel,Mobile App,One-time
+CUST000077,2025-01-17,324.4,Utilities,Online,One-time
+CUST000077,2025-02-27,183.41,Healthcare,Online,One-time
+CUST000077,2025-11-01,2094.23,Healthcare,Online,One-time
+CUST000078,2025-01-03,770.22,Healthcare,Online,Recurring
+CUST000078,2025-01-04,1900.53,Gas,Mobile App,Recurring
+CUST000078,2024-11-12,157.14,Healthcare,Online,Recurring
+CUST000078,2025-02-24,10.47,Travel,Online,One-time
+CUST000079,2025-06-13,2162.76,Utilities,Online,One-time
+CUST000079,2024-12-03,1202.88,Grocery,Online,One-time
+CUST000079,2025-06-01,2415.95,Entertainment,Mobile App,One-time
+CUST000079,2025-01-31,2014.22,Gas,Mobile App,One-time
+CUST000080,2025-02-24,1574.31,Grocery,Online,Recurring
+CUST000080,2025-07-05,1762.18,Shopping,Online,One-time
+CUST000080,2025-02-10,40.89,Utilities,Online,Recurring
+CUST000081,2025-03-20,573.62,Entertainment,In-Store,One-time
+CUST000081,2025-08-26,2194.33,Dining,In-Store,One-time
+CUST000081,2025-07-05,471.47,Healthcare,In-Store,Recurring
+CUST000082,2025-02-07,1461.19,Utilities,In-Store,One-time
+CUST000082,2025-06-06,168.47,Gas,Online,One-time
+CUST000082,2025-04-15,2274.97,Gas,Mobile App,One-time
+CUST000082,2025-08-29,72.6,Healthcare,Online,One-time
+CUST000083,2025-09-16,352.43,Travel,Mobile App,One-time
+CUST000083,2025-03-15,2370.79,Entertainment,In-Store,One-time
+CUST000083,2025-06-23,1694.3,Gas,Online,One-time
+CUST000083,2025-08-27,1634.04,Dining,Online,One-time
+CUST000084,2025-02-18,679.71,Entertainment,Online,One-time
+CUST000084,2025-09-02,1186.51,Dining,Mobile App,One-time
+CUST000084,2024-11-05,2429.12,Shopping,In-Store,One-time
+CUST000085,2025-01-15,1124.2,Gas,Online,One-time
+CUST000085,2025-09-14,29.08,Entertainment,Mobile App,Recurring
+CUST000085,2024-11-14,853.76,Shopping,Online,One-time
+CUST000085,2025-07-19,740.79,Entertainment,Online,Recurring
+CUST000086,2025-09-22,2047.33,Shopping,Online,One-time
+CUST000086,2025-09-22,83.87,Utilities,In-Store,Recurring
+CUST000086,2024-12-04,2324.27,Shopping,Online,One-time
+CUST000087,2025-07-16,1523.68,Utilities,Online,One-time
+CUST000087,2025-02-25,1806.27,Grocery,In-Store,One-time
+CUST000087,2025-04-01,110.99,Gas,In-Store,One-time
+CUST000088,2025-05-25,1146.03,Dining,Online,One-time
+CUST000088,2025-08-10,2251.8,Gas,Online,One-time
+CUST000088,2025-02-17,1674.75,Grocery,In-Store,Recurring
+CUST000088,2025-02-09,1260.36,Travel,Mobile App,One-time
+CUST000089,2025-08-10,1598.31,Shopping,Mobile App,One-time
+CUST000089,2024-11-17,363.92,Grocery,In-Store,One-time
+CUST000089,2025-03-12,1220.14,Shopping,Online,Recurring
+CUST000089,2025-09-01,1401.02,Healthcare,In-Store,Recurring
+CUST000089,2025-01-12,2115.55,Entertainment,Mobile App,One-time
+CUST000090,2025-08-21,772.72,Dining,In-Store,One-time
+CUST000090,2025-01-18,2057.83,Gas,In-Store,Recurring
+CUST000090,2025-10-10,803.98,Utilities,Online,One-time
+CUST000091,2025-07-25,988.51,Utilities,Online,One-time
+CUST000091,2025-10-26,365.06,Utilities,In-Store,Recurring
+CUST000091,2025-01-31,73.36,Gas,Online,One-time
+CUST000091,2025-06-29,1494.01,Grocery,In-Store,One-time
+CUST000092,2025-05-10,552.55,Gas,In-Store,One-time
+CUST000092,2025-07-12,359.98,Shopping,Online,Recurring
+CUST000092,2025-08-27,2410.4,Gas,Online,One-time
+CUST000092,2024-11-04,976.09,Dining,Online,One-time
+CUST000093,2025-03-02,730.22,Shopping,Mobile App,One-time
+CUST000093,2025-07-01,791.78,Healthcare,Online,Recurring
+CUST000093,2025-04-15,2460.19,Shopping,In-Store,One-time
+CUST000094,2025-07-16,2427.15,Entertainment,In-Store,One-time
+CUST000094,2025-01-01,1335.32,Shopping,In-Store,Recurring
+CUST000094,2025-09-21,2068.77,Shopping,Online,One-time
+CUST000095,2025-10-12,2416.38,Healthcare,In-Store,One-time
+CUST000095,2025-01-26,2499.29,Shopping,In-Store,One-time
+CUST000095,2025-02-02,1839.1,Dining,In-Store,One-time
+CUST000095,2025-02-25,1159.0,Healthcare,Online,One-time
+CUST000096,2025-07-24,1362.13,Travel,Online,One-time
+CUST000096,2024-11-13,1808.14,Shopping,In-Store,One-time
+CUST000096,2025-03-01,1978.37,Gas,Online,One-time
+CUST000097,2025-09-17,95.81,Entertainment,Online,One-time
+CUST000097,2025-01-02,243.24,Gas,Mobile App,One-time
+CUST000097,2025-02-25,1233.63,Travel,Online,Recurring
+CUST000098,2025-04-13,2297.65,Travel,In-Store,Recurring
+CUST000098,2025-03-28,1024.88,Travel,In-Store,One-time
+CUST000098,2025-05-23,509.18,Grocery,Online,One-time
+CUST000098,2024-11-30,2118.95,Utilities,Online,One-time
+CUST000098,2024-12-14,1126.31,Shopping,Mobile App,One-time
+CUST000099,2025-04-08,1908.87,Entertainment,In-Store,One-time
+CUST000099,2025-09-09,1322.79,Utilities,Online,One-time
+CUST000099,2025-04-22,840.18,Travel,Online,Recurring
+CUST000099,2025-01-03,2476.46,Dining,In-Store,Recurring
+CUST000099,2024-12-10,15.77,Travel,In-Store,Recurring
+CUST000100,2025-09-26,24.11,Utilities,In-Store,One-time
+CUST000100,2025-06-28,2212.22,Travel,In-Store,One-time
+CUST000100,2025-02-10,1810.64,Entertainment,Online,One-time
